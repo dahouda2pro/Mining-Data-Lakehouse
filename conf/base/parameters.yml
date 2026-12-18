@@ -1,0 +1,7 @@
+minio:
+  endpoint: "localhost:9000"
+  secure: false
+  bucket: "gradecontrol"
+  object_name: "grade control.xlsx"
+  sheet_name: 0
+

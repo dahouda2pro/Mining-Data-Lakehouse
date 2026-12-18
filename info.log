@@ -1,0 +1,226 @@
+2026-12-18 10:36:54,681 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 10:36:54,949 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 10:49:45,341 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 10:49:45,692 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 10:51:45,050 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 10:51:45,351 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:12:32,990 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:12:33,228 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:12:53,042 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:12:53,671 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:14:10,437 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:14:11,055 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:17:03,821 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:17:04,465 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:17:53,708 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:17:54,353 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:19:08,307 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:19:08,998 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:21:18,079 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:21:18,718 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:29:13,788 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:29:14,399 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:29:30,332 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:29:30,953 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:29:49,972 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:29:50,555 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:30:04,725 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:30:04,980 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:31:53,774 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:31:54,034 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:34:56,153 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:34:56,413 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:36:13,906 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:36:14,144 - kedro.framework.session.session - INFO - Kedro project mining-data-lakehouse
+2026-12-18 11:36:14,146 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:456: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:36:14,152 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:463: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:36:14,539 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:37:38,807 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:37:39,428 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:38:01,991 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:38:02,260 - kedro.framework.session.session - INFO - Kedro project mining-data-lakehouse
+2026-12-18 11:38:02,262 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:456: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:38:02,268 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:463: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:38:02,654 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:463: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:38:02,664 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:559: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver("oc.env", oc.env)
+
+2026-12-18 11:38:02,676 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:41:37,856 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:41:38,119 - kedro.framework.session.session - INFO - Kedro project mining-data-lakehouse
+2026-12-18 11:41:38,122 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:456: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:41:38,129 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:463: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:41:38,545 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:463: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:41:38,555 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:559: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver("oc.env", oc.env)
+
+2026-12-18 11:41:38,566 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:43:55,931 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:43:56,591 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:45:04,732 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:45:05,423 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:45:23,701 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:45:23,964 - kedro.framework.session.session - INFO - Kedro project mining-data-lakehouse
+2026-12-18 11:45:23,967 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:456: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:45:23,973 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:463: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:45:24,448 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:463: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:45:24,460 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:559: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver("oc.env", oc.env)
+
+2026-12-18 11:45:24,470 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:45:25,775 - kedro.runner.sequential_runner - INFO - Using synchronous mode for loading and saving data. Use the --async flag for potential performance gains. https://docs.kedro.org/en/stable/nodes_and_pipelines/run_a_pipeline.html#load-and-save-asynchronously
+2026-12-18 11:45:25,777 - kedro.io.data_catalog - INFO - Loading data from [dark_orange]params:minio[/dark_orange] (MemoryDataset)...
+2026-12-18 11:45:25,778 - kedro.pipeline.node - INFO - Running node: read_excel_from_minio_node: read_excel_from_minio([params:minio]) -> [raw_excel_df]
+2026-12-18 11:45:25,780 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:456: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:45:26,486 - kedro.io.data_catalog - INFO - Saving data to [dark_orange]raw_excel_df[/dark_orange] (MemoryDataset)...
+2026-12-18 11:45:26,491 - kedro.runner.sequential_runner - INFO - Completed node: read_excel_from_minio_node
+2026-12-18 11:45:26,493 - kedro.runner.sequential_runner - INFO - Completed 1 out of 2 tasks
+2026-12-18 11:45:26,495 - kedro.io.data_catalog - INFO - Loading data from [dark_orange]raw_excel_df[/dark_orange] (MemoryDataset)...
+2026-12-18 11:45:26,497 - kedro.pipeline.node - INFO - Running node: display_dataframe_info_node: display_dataframe_info([raw_excel_df]) -> None
+2026-12-18 11:45:26,626 - kedro.runner.sequential_runner - INFO - Completed node: display_dataframe_info_node
+2026-12-18 11:45:26,628 - kedro.runner.sequential_runner - INFO - Completed 2 out of 2 tasks
+2026-12-18 11:45:26,629 - kedro.runner.sequential_runner - INFO - Pipeline execution completed successfully in 0.9 sec.
+2026-12-18 11:47:31,406 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:47:31,653 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:47:45,771 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:47:46,040 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:49:24,678 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:49:28,403 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:49:29,020 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro_viz/api/apps.py:19: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  from kedro_viz.api.rest.responses.utils import EnhancedORJSONResponse
+
+2026-12-18 11:49:29,186 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:456: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:49:29,192 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:463: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:49:29,202 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:559: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver("oc.env", oc.env)
+
+2026-12-18 11:49:30,330 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:49:32,502 - kedro_viz.api.rest.responses.run_events - WARNING - Run events file .viz/kedro_pipeline_events.json not found. It may be due to missing `kedro run`
+2026-12-18 11:49:34,351 - kedro_viz.api.rest.responses.run_events - WARNING - Run events file .viz/kedro_pipeline_events.json not found. It may be due to missing `kedro run`
+2026-12-18 11:50:52,253 - kedro.framework.project - INFO - Using 'conf/logging.yml' as logging configuration. You can change this by setting the KEDRO_LOGGING_CONFIG environment variable accordingly.
+2026-12-18 11:50:52,543 - kedro.framework.session.session - INFO - Kedro project mining-data-lakehouse
+2026-12-18 11:50:52,545 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:456: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:50:52,553 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:463: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:50:52,939 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:463: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:50:53,001 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:559: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver("oc.env", oc.env)
+
+2026-12-18 11:50:53,011 - kedro_telemetry.plugin - INFO - Kedro is sending anonymous usage data with the sole purpose of improving the product. No personal data or IP addresses are stored on our side. To opt out, set the `KEDRO_DISABLE_TELEMETRY` or `DO_NOT_TRACK` environment variables, or create a `.telemetry` file in the current working directory with the contents `consent: false`. To hide this message, explicitly grant or deny consent. Read more at https://docs.kedro.org/en/stable/about/telemetry/
+2026-12-18 11:50:54,533 - kedro_viz.integrations.kedro.run_hooks - WARNING - Workflow tracking is disabled during partial pipeline runs (executed using --from-nodes, --to-nodes, --tags, --pipeline, and more). `.viz/kedro_pipeline_events.json` will be created only during a full kedro run. See issue https://github.com/kedro-org/kedro-viz/issues/2443 for more details.
+2026-12-18 11:50:54,537 - kedro.runner.sequential_runner - INFO - Using synchronous mode for loading and saving data. Use the --async flag for potential performance gains. https://docs.kedro.org/en/stable/nodes_and_pipelines/run_a_pipeline.html#load-and-save-asynchronously
+2026-12-18 11:50:54,539 - kedro.io.data_catalog - INFO - Loading data from [dark_orange]params:minio[/dark_orange] (MemoryDataset)...
+2026-12-18 11:50:54,540 - kedro.pipeline.node - INFO - Running node: read_excel_from_minio_node: read_excel_from_minio([params:minio]) -> [raw_excel_df]
+2026-12-18 11:50:54,542 - py.warnings - WARNING - /home/anyaccess/dmwamba2-t1/dahouda_folder/mining_data_lakehouse/.venv/lib/python3.12/site-packages/kedro/config/omegaconf_config.py:456: UserWarning: register_new_resolver() is deprecated and will be removed in a future release.
+Use register_resolver() instead.
+See https://github.com/hydra-ecosystem/omegaconf/issues/426 for migration instructions.
+
+  OmegaConf.register_new_resolver(
+
+2026-12-18 11:50:55,192 - kedro.io.data_catalog - INFO - Saving data to [dark_orange]raw_excel_df[/dark_orange] (MemoryDataset)...
+2026-12-18 11:50:55,198 - kedro.runner.sequential_runner - INFO - Completed node: read_excel_from_minio_node
+2026-12-18 11:50:55,200 - kedro.runner.sequential_runner - INFO - Completed 1 out of 2 tasks
+2026-12-18 11:50:55,202 - kedro.io.data_catalog - INFO - Loading data from [dark_orange]raw_excel_df[/dark_orange] (MemoryDataset)...
+2026-12-18 11:50:55,204 - kedro.pipeline.node - INFO - Running node: display_dataframe_info_node: display_dataframe_info([raw_excel_df]) -> None
+2026-12-18 11:50:55,336 - kedro.runner.sequential_runner - INFO - Completed node: display_dataframe_info_node
+2026-12-18 11:50:55,338 - kedro.runner.sequential_runner - INFO - Completed 2 out of 2 tasks
+2026-12-18 11:50:55,339 - kedro.runner.sequential_runner - INFO - Pipeline execution completed successfully in 0.8 sec.
